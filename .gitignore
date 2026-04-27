@@ -1,0 +1,154 @@
+# =============================================================================
+# TryAngle42 — root .gitignore
+# Sourced from GitHub's official Python and Node templates, plus Expo / Metro
+# specifics and prototype-specific paths.
+# =============================================================================
+
+
+# -----------------------------------------------------------------------------
+# Secrets & local configuration  (NEVER COMMIT THESE)
+# -----------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.crt
+*.p12
+*.keystore
+
+
+# -----------------------------------------------------------------------------
+# Python  (FastAPI backend)
+# -----------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Packaging / build artifacts
+build/
+dist/
+wheels/
+*.egg
+*.egg-info/
+.installed.cfg
+.pip/
+pip-wheel-metadata/
+
+# Test / coverage / type-check caches
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+nosetests.xml
+.cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+
+# Local SQLite (we use Postgres in prod, but be defensive)
+*.sqlite
+*.sqlite3
+*.db
+
+# Jupyter / IPython artifacts (in case anyone explores)
+.ipynb_checkpoints/
+
+
+# -----------------------------------------------------------------------------
+# Node / npm / yarn / pnpm  (mobile)
+# -----------------------------------------------------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+.npm/
+.yarn/cache/
+.yarn/install-state.gz
+.yarn/build-state.yml
+.yarn/unplugged/
+
+# Lock files: keep package-lock.json (npm) committed for reproducibility.
+# Uncomment to drop an additional lock if you switch package managers:
+# yarn.lock
+# pnpm-lock.yaml
+
+
+# -----------------------------------------------------------------------------
+# Expo / React Native / Metro
+# -----------------------------------------------------------------------------
+.expo/
+.expo-shared/
+web-build/
+dist/
+ios/
+android/
+*.jks
+*.p8
+*.mobileprovision
+*.orig.*
+
+# Metro / Hermes / RN build outputs
+.metro-health-check*
+.haste_cache/
+
+# EAS local secrets (if added later)
+.easignore
+eas-credentials.json
+
+
+# -----------------------------------------------------------------------------
+# TypeScript
+# -----------------------------------------------------------------------------
+*.tsbuildinfo
+.tsc-cache/
+
+
+# -----------------------------------------------------------------------------
+# Editors / IDEs
+# -----------------------------------------------------------------------------
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.shared.json
+.idea/
+*.iml
+*.swp
+*.swo
+
+
+# -----------------------------------------------------------------------------
+# Operating system
+# -----------------------------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+
+# -----------------------------------------------------------------------------
+# Logs / temp files
+# -----------------------------------------------------------------------------
+*.log
+*.tmp
+*.bak
+*.old
+logs/
+tmp/
+temp/

@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "TryAngle42",
+    "slug": "tryangle42",
+    "scheme": "tryangle42",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0B0F19"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tryangle42.app"
+    },
+    "android": {
+      "package": "com.tryangle42.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B0F19"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "extra": {},
+    "plugins": []
+  }
+}
